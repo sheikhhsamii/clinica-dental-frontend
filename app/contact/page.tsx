@@ -26,11 +26,11 @@ export default function ContactPage() {
           <h1 className="mt-4 max-w-xl text-5xl font-semibold leading-[1.06] tracking-[-0.06em] text-[#173042] md:text-6xl">Let&apos;s start a conversation about your smile.</h1>
           <p className="mt-6 max-w-lg text-lg leading-8 text-slate-500">Have a question, want to request an appointment, or simply want to learn more? Send us a note and our team will get back to you.</p>
           <div className="mt-10 grid gap-5 sm:grid-cols-2">
-            {[[Mail, 'Email us', 'hello@clinicadental.example'], [Phone, 'Call us', 'Phone number coming soon'], [MapPin, 'Visit us', 'Texas, USA'], [Clock3, 'Hours', 'By appointment']].map(([Icon, label, value]) => <div className="flex items-start gap-3" key={label as string}><span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#dff5f2] text-[#087e8b]"><Icon className="size-4" /></span><div><p className="text-sm font-semibold text-[#173042]">{label as string}</p><p className="mt-1 text-sm leading-5 text-slate-500">{value as string}</p></div></div>)}
+            {[[Mail, 'Email us', 'hello@clinicadental.example'], [Phone, 'Call us', '(512) 555-0187'], [MapPin, 'Visit us', 'Texas, USA'], [Clock3, 'Hours', 'Mon–Fri, 8:00 AM–5:00 PM']].map(([Icon, label, value]) => <div className="flex items-start gap-3" key={label as string}><span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#dff5f2] text-[#087e8b]"><Icon className="size-4" /></span><div><p className="text-sm font-semibold text-[#173042]">{label as string}</p><p className="mt-1 text-sm leading-5 text-slate-500">{value as string}</p></div></div>)}
           </div>
         </div>
         <div className="relative min-h-[320px] sm:min-h-[430px]">
-          <div className="absolute inset-0 overflow-hidden rounded-[2.5rem] rounded-bl-[7rem] bg-[#d6f3f1] shadow-[0_24px_70px_rgba(23,48,66,0.14)]"><Image src="/clinic-team.png" alt="Clinica Dental team ready to welcome patients" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 55vw" /></div>
+          <div className="absolute inset-0 overflow-hidden rounded-[2.5rem] rounded-bl-[7rem] bg-[#d6f3f1] shadow-[0_24px_70px_rgba(23,48,66,0.14)]"><Image src="/clinic-hero.png" alt="Dentist welcoming a patient in a bright dental clinic" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 55vw" /></div>
         </div>
       </section>
 

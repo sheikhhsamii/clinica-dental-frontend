@@ -29,7 +29,11 @@
 }
 
 * { @apply border-border; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scrollbar-width: thin; scrollbar-color: #087e8b #e8f3f2; }
+body::-webkit-scrollbar { width: 12px; }
+body::-webkit-scrollbar-track { background: #e8f3f2; }
+body::-webkit-scrollbar-thumb { border: 3px solid #e8f3f2; border-radius: 999px; background: linear-gradient(180deg, #087e8b, #173042); }
+body::-webkit-scrollbar-thumb:hover { background: #075d68; }
 body { @apply bg-background text-foreground; font-family: var(--font-inter), sans-serif; }
 h1, h2, h3, h4, h5, h6 { font-family: var(--font-jakarta), sans-serif; }
 
