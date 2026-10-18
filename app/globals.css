@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-heading: #173042;
+  --color-primary: #087e8b;
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+:root {
+  color-scheme: light;
+  --background: #f8fcfc;
+  --foreground: #64748b;
+  --card: #ffffff;
+  --card-foreground: #173042;
+  --border: #e3ecef;
+  --ring: #087e8b;
+}
+
+* { @apply border-border; }
+html { scroll-behavior: smooth; }
+body { @apply bg-background text-foreground; font-family: var(--font-inter), sans-serif; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-jakarta), sans-serif; }
+
+.eyebrow { color: #087e8b; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+.service-icon { display: grid; width: 2.75rem; height: 2.75rem; place-items: center; border-radius: 0.9rem; }
+.service-icon.seafoam { background: #dff5f2; color: #087e8b; }
+.service-icon.peach { background: #fbe9dc; color: #b66a43; }
+.service-icon.sun { background: #fff3cd; color: #a37500; }
+.service-icon.sky { background: #e2f0f7; color: #37718d; }
+.service-icon.lavender { background: #eee9fa; color: #7154a8; }
+.service-icon.rose { background: #f9e3e5; color: #b15a68; }
+
+@keyframes loading { 0% { transform: translateX(-100%); } 50%, 100% { transform: translateX(220%); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
